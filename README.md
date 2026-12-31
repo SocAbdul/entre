@@ -13,6 +13,8 @@ ENTRE lee un WhatsApp, un mail o lo que estás a punto de enviar. Separa lo que 
 
 También distingue un pedido limpio. Si el mensaje nombra alcance, tiempo y una salida, la lectura queda limpia.
 
+La web está en [socabdul.github.io/entre](https://socabdul.github.io/entre/). Es estática: GitHub Pages, sin servidor y sin coste. El texto que pegas no sale del navegador.
+
 ## Probarlo
 
 En la app, sin escribir nada:
