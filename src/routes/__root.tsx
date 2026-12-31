@@ -10,11 +10,11 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: APP_NAME },
+      { title: "ENTRE — un WhatsApp no es un acuerdo" },
       {
         name: "description",
         content:
-          "Un mensaje no es un acuerdo. ENTRE separa lo que compromete, lo que deja sin decir y lo que cuesta decir que sí.",
+          "Pega el WhatsApp del jefe, de un cliente o de quien sea. ENTRE separa lo que el mensaje compromete, lo que deja sin decir y lo que cuesta decir que sí. Sin cuenta, en tu navegador.",
       },
       { name: "theme-color", content: "#f4efe6" },
     ],
