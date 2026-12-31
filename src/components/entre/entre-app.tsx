@@ -211,6 +211,14 @@ export function EntreApp() {
               <p className="mt-3 text-sm text-muted">
                 {t.private} {t.works}
               </p>
+              <p className="mt-2 text-sm">
+                <a
+                  className="underline decoration-pencil underline-offset-4"
+                  href="https://github.com/SocAbdul/entre"
+                >
+                  {lang === "es" ? "Código en GitHub" : "Code on GitHub"}
+                </a>
+              </p>
 
               <div className="mt-8 grid grid-cols-2 gap-2" role="group" aria-label={t.sideIn}>
                 {(
